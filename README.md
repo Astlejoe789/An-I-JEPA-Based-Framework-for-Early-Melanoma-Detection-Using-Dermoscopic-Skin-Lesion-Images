@@ -1,0 +1,1 @@
+# An-I-JEPA-Based-Framework-for-Early-Melanoma-Detection-Using-Dermoscopic-Skin-Lesion-Images
