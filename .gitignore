@@ -1,0 +1,28 @@
+# Datasets and generated files
+data/
+features/
+checkpoints/
+models/
+outputs/
+research/
+
+# Model weights
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+.env.*
+.venv/
+*.pem
+*.key

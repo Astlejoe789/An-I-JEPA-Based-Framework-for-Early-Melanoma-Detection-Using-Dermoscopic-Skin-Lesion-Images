@@ -1,0 +1,12 @@
+{
+  "test_images": 2999,
+  "threshold_from_validation": 0.5353077627267122,
+  "accuracy": 0.9293097699233077,
+  "balanced_accuracy": 0.9293159884367356,
+  "precision_malignant": 0.945983379501385,
+  "sensitivity_malignant": 0.9106666666666666,
+  "specificity_benign": 0.9479653102068045,
+  "f1_malignant": 0.9279891304347826,
+  "roc_auc": 0.9803615743829219,
+  "average_precision": 0.9809259069642654
+}
