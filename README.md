@@ -1,15 +1,15 @@
 # An I-JEPA-Based Framework for Early Melanoma Detection Using Dermoscopic Skin Lesion Images
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Astlejoe789/An-I-JEPA-Based-Framework-for-Early-Melanoma-Detection-Using-Dermoscopic-Skin-Lesion-Images/blob/main/notebooks/03_ijepa_melanoma_classification.ipynb)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-![Accuracy](https://img.shields.io/badge/Test%20Accuracy-92.93%25-success)
-![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0.9804-blue)
-![Dataset](https://img.shields.io/badge/Dataset-24%2C462%20Images-orange)
-![Status](https://img.shields.io/badge/Status-Research%20Prototype-yellow)
+[![Accuracy](https://img.shields.io/badge/Test%20Accuracy-92.93%25-success)](results/ijepa_test_metrics.json)
+[![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0.9804-blue)](results/ijepa_roc_curve.png)
+[![Dataset](https://img.shields.io/badge/Dataset-24%2C462%20Images-orange)](manifests/)
+[![Status](https://img.shields.io/badge/Status-Research%20Prototype-yellow)](#project-overview)
 
 ## Project Overview
 
